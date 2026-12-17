@@ -1,18 +1,18 @@
 # Hi, I'm Abdallah Elgamasy 👋
 
-🎓 **Computer Engineering M.Sc. Student at OSTİM Technical University**  
-💻 **Software Engineering Graduate**
+ **Computer Engineering M.Sc. Student at OSTİM Technical University**  
+ **Software Engineering Graduate**
 
 I am interested in building secure, intelligent, and privacy-aware software systems. My interests combine cybersecurity, artificial intelligence, privacy-preserving data processing, and data engineering.
 
-## 🔍 Areas of Interest
+## Areas of Interest
 
 - **Cybersecurity:** SIEM, Network Access Control (NAC), security monitoring, and incident response automation.
 - **Privacy Engineering:** Data anonymization, pseudonymization, masking, hashing, and privacy-aware analytics.
 - **Artificial Intelligence:** Applied AI, machine learning workflows, and intelligent systems.
 - **Data Engineering:** Data processing pipelines, data management, analytics, and scalable data platforms.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 - **Programming:** Python
 - **Data Processing:** Pandas, PostgreSQL
@@ -20,7 +20,7 @@ I am interested in building secure, intelligent, and privacy-aware software syst
 - **Development Tools:** Git, GitHub, Linux, Streamlit
 - **AI & Data:** AI/ML workflows, data transformation, privacy-preserving techniques
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. AI Privacy Pipeline — Data Anonymization Orchestrator
 A data processing pipeline demonstrating privacy-preserving transformations across different data formats and use cases.
@@ -32,7 +32,7 @@ A cybersecurity lab project integrating Security Onion and PacketFence through a
 
 **Technologies:** Security Onion, PacketFence, Python, REST API, VLAN Segmentation.
 
-## 🔬 Current Academic & Technical Interests
+## Current Academic & Technical Interests
 
 - Privacy-preserving data systems
 - Big Data and Data Lake architectures
@@ -40,7 +40,7 @@ A cybersecurity lab project integrating Security Onion and PacketFence through a
 - Event-time stream processing
 - Dynamic trust assessment and cybersecurity intelligence
 
-## 🎯 Professional Goal
+## Professional Goal
 
 To contribute to the development of secure, scalable, and intelligent systems through software engineering, cybersecurity, and privacy-focused technologies.
 
