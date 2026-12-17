@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Abdallah Elgamasy 👋
 
-<!--
-**AbdallahElgamasy/AbdallahElgamasy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Engineering M.Sc. Student at OSTİM Technical University**  
+💻 **Software Engineering Graduate**
 
-Here are some ideas to get you started:
+I am interested in building secure, intelligent, and privacy-aware software systems. My interests combine cybersecurity, artificial intelligence, privacy-preserving data processing, and data engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Areas of Interest
+
+- **Cybersecurity:** SIEM, Network Access Control (NAC), security monitoring, and incident response automation.
+- **Privacy Engineering:** Data anonymization, pseudonymization, masking, hashing, and privacy-aware analytics.
+- **Artificial Intelligence:** Applied AI, machine learning workflows, and intelligent systems.
+- **Data Engineering:** Data processing pipelines, data management, analytics, and scalable data platforms.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Data Processing:** Pandas, PostgreSQL
+- **Cybersecurity:** Security Onion, PacketFence, Wireshark
+- **Development Tools:** Git, GitHub, Linux, Streamlit
+- **AI & Data:** AI/ML workflows, data transformation, privacy-preserving techniques
+
+## 🚀 Featured Projects
+
+### 1. AI Privacy Pipeline — Data Anonymization Orchestrator
+A data processing pipeline demonstrating privacy-preserving transformations across different data formats and use cases.
+
+**Technologies:** Python, Pandas, Data Anonymization, Pseudonymization, K-Anonymity, Differential Privacy.
+
+### 2. SIEM–NAC Integration
+A cybersecurity lab project integrating Security Onion and PacketFence through a Python-based service to demonstrate automated security alert handling and network isolation workflows.
+
+**Technologies:** Security Onion, PacketFence, Python, REST API, VLAN Segmentation.
+
+## 🔬 Current Academic & Technical Interests
+
+- Privacy-preserving data systems
+- Big Data and Data Lake architectures
+- Distributed intelligent systems
+- Event-time stream processing
+- Dynamic trust assessment and cybersecurity intelligence
+
+## 🎯 Professional Goal
+
+To contribute to the development of secure, scalable, and intelligent systems through software engineering, cybersecurity, and privacy-focused technologies.
+
+---
+
+**Abdallah Elgamasy**  
+Computer Engineering M.Sc. Student | Software Engineering Graduate
