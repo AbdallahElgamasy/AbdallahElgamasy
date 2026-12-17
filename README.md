@@ -42,7 +42,7 @@ A collaborative project combining generative AI, diffusion models, and an intera
 
 **Technologies:** Python, FastAPI, Next.js, React, Konva.js, SQLite, ComfyUI, FLUX.1, PuLID, IP-Adapter, LoRA.
 
-**Repository:** [AI Comic Studio Capstone](https://github.com/projectmanga2026-afk/ai-comic-studio-capstone)
+**Repository:** [My Fork — AI Comic Studio Capstone](https://github.com/AbdallahElgamasy/ai-comic-studio-capstone) (fork of the [original team repository](https://github.com/projectmanga2026-afk/ai-comic-studio-capstone))
 
 ## Current Academic & Technical Interests
 
