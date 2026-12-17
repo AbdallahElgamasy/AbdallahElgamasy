@@ -32,6 +32,18 @@ A cybersecurity lab project integrating Security Onion and PacketFence through a
 
 **Technologies:** Security Onion, PacketFence, Python, REST API, VLAN Segmentation.
 
+### 3. AI Comic Studio — Team Capstone Project
+
+A Multi-Character Generative AI Pipeline for Visual Storytelling, developed at OSTİM Technical University.
+
+**Project Role:** MLOps
+
+A collaborative project combining generative AI, diffusion models, and an interactive web application to support multi-character comic generation and character identity consistency.
+
+**Technologies:** Python, FastAPI, Next.js, React, Konva.js, SQLite, ComfyUI, FLUX.1, PuLID, IP-Adapter, LoRA.
+
+**Repository:** [AI Comic Studio Capstone](https://github.com/projectmanga2026-afk/ai-comic-studio-capstone)
+
 ## Current Academic & Technical Interests
 
 - Privacy-preserving data systems
